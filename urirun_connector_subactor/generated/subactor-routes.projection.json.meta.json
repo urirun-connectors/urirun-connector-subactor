@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:2f77b3f7f8554a0578e6a994611dec1ddfeb8aab6e97095a9f8b3f96d1c03b67",
+  "entryCount": 62,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:afaf0c1aaddca2c891eb6f281f25e8fd5f9472d2ead9b320ec0c718504cf276e",
+      "format": "toon@1",
+      "path": "urirun_connector_subactor/generated/subactor-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "SUBACTOR_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:548e557f06a01bffe57be06b5799271754ce01636179e50ce2fe67bfb54caa27",
+  "source": "urirun_connector_subactor/connector.registry.policy",
+  "specSha256": "sha256:17e9e1b15a274eb35a824e4650b873609202d7d331efac7156df2f1ea761ea09",
+  "target": "urirun_connector_subactor/generated/subactor-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
